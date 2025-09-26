@@ -1,0 +1,6 @@
+# a=int(input("Enter the number one:"))
+# b=int(input("Enter the number two:"))
+# print("Then sum of your number is : ",a+b)
+d=int(input("Enter the number here:"))
+print("The sqare of a number is:",d*d)
+print("The sqare of a number is:",d**4)
