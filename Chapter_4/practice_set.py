@@ -35,9 +35,9 @@
 # print(marks)
 
 # 3.Check that tuple cant be changed in a python
-# a=(1,2,3,4,4)
-# a[4]=5
-# print(a)
+a=(1,2,3,4,4)
+a[4]=5
+print(a)
 
 
 # 4.write a program to sum a list with 4 number 

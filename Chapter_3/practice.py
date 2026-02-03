@@ -1,10 +1,10 @@
-# # 1.print the goodmorning message from input
+# # Q1.print the goodmorning message from input
 # user=input("Enter the name:");
 # # print("Good morning ",user)
-# print(f"Hello good morning {user}")
+# print(f"Hello good morning {user}")  #like js $ and `` here use f string for the print of variable
 
 
-# 2. selection name and date
+# Q2. selection name and date
 # letter = ''' Dear <|Name|> 
 #              you are selected 
 #               in our staff on 

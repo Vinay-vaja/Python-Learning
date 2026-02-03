@@ -9,10 +9,10 @@ print(nameShort)
 
 fullName="vinayvaja"
 print(fullName[0:3])
-print(fullName[-6:-9])
+print(fullName[-9:-6])
 
-print(fullName[0:9:2])  # 0 to 9 length ma 2 2 skip kari ne character print thatha jai 
-print(fullName[0:])
+
+print(fullName[0:9:2])  # 0 to 9 length ma take every 2 nd character
 print(fullName[:9])
 
 course="hare krishna"
